@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header-dark.svg?v=3">
-  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header-light.svg?v=3" alt="Raghav Singh — Logic Fracture" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header.svg?v=4" alt="Raghav Singh — Logic Fracture" width="100%">
 
 I build media tools that agents can operate. A project is a JSON file a model can read and rewrite; the render is deterministic, so it can be diffed and reviewed. Video, motion graphics, 3D, voice — and the router that keeps them running offline.
 
