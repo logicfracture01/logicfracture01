@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header-dark.svg?v=2">
-  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header-light.svg?v=2" alt="Raghav Singh — Logic Fracture" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header-dark.svg?v=3">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header-light.svg?v=3" alt="Raghav Singh — Logic Fracture" width="100%">
 </picture>
 
 I build media tools that agents can operate. A project is a JSON file a model can read and rewrite; the render is deterministic, so it can be diffed and reviewed. Video, motion graphics, 3D, voice — and the router that keeps them running offline.
@@ -19,13 +19,13 @@ A CLI-first compositor. Compositions, layers, keyframes, expressions, masks, tra
 - **Proven:** 116 tests across the model, animation and SVG output. [CI is green](https://github.com/logicfracture01/logic-motion/actions).
 - **Bounded:** dependency-free Rust core; `rsvg-convert` and `ffmpeg` sit only at the edges.
 
-### [logic-edit-rs](https://github.com/logicfracture01/logic-edit-rs) · a video editor with nothing underneath
+### [logic-edit](https://github.com/logicfracture01/logic-edit) · a video editor for the terminal
 
-No ffmpeg, no ffprobe, no crates. The entire media path — JSON, PNG, BMP, PNM, WAV, APNG, AVI — is implemented in the repository.
+No ffmpeg, no ffprobe, no external media binaries. The entire media path — JSON, PNG, BMP, PNM, WAV, APNG, AVI, GIF, JPEG — is implemented in the repository.
 
-- **Self-reliant:** Rust 2021, `std` only, 60 unit tests.
+- **Self-reliant:** Rust 2021, `std` only, 75 unit tests.
 - **Non-destructive:** an edit is a JSON program; source media is never rewritten.
-- **Small surface:** no external binaries to install or version.
+- **Resilient:** a job journal detects interrupted renders and resumes them.
 
 ### [logic-metals](https://github.com/logicfracture01/logic-metals) · 3D for machines that think
 
