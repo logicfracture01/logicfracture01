@@ -40,11 +40,9 @@ A 3D creation suite where a scene is a JSON file plus a script: quad and n-gon m
 
 <br>
 
-**[logic-edit](https://github.com/logicfracture01/logic-edit)** — non-destructive video editor for the terminal. Every cut is a line in `project.json`, compiled into a single ffmpeg filter graph at render time.
-
 **[logic-audio](https://github.com/logicfracture01/logic-audio)** — local-first text-to-speech for agents, with its own ONNX inference runner instead of shelling out to a TTS binary.
 
-**[logic-router](https://github.com/logicfracture01/logic-router)** — dependency-free local router for free LLM tiers: one OpenAI-compatible endpoint, failover, bounded concurrency, circuit breakers, crash supervisor. Keys stay on the device. Node reference implementation with a Rust port.
+**[logic-router](https://github.com/logicfracture01/logic-router)** — dependency-free local router for free LLM tiers: one OpenAI-compatible endpoint, failover, bounded concurrency, circuit breakers, crash supervisor. Keys stay on the device.
 
 **VRENLY** — tooling, asset storage and analytics for a video channel.
 
