@@ -7,7 +7,7 @@
 
 Local-first · MIT · no binary project files · Rust, TypeScript, Python
 
-<sub>[01 Selected work](#01--selected-work) · [02 How they are built](#02--how-they-are-built) · [03 Logic Fracture](#03--logic-fracture) · [↑ top](#)</sub>
+<sub>[01 Selected work](#user-content-01--selected-work) · [02 How they are built](#user-content-02--how-they-are-built) · [03 Logic Fracture](#user-content-03--logic-fracture) · [↑ top](#)</sub>
 
 <p align="right">
   <a href="https://github.com/logicfracture01/logic-motion/actions"><img src="https://img.shields.io/github/actions/workflow/status/logicfracture01/logic-motion/ci.yml?branch=main&style=flat-square&label=motion%20ci&labelColor=0b0b10" alt="logic-motion CI"></a>
