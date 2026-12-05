@@ -17,6 +17,8 @@ A CLI-first compositor. Compositions, layers, keyframes, expressions, masks, tra
 - **Proven** — 116 tests across the model, animation and SVG output, with [CI green](https://github.com/logicfracture01/logic-motion/actions).
 - **Bounded** — dependency-free Rust core; `rsvg-convert` and `ffmpeg` sit only at the edges.
 
+<a href="https://github.com/logicfracture01/logic-motion"><img src="https://raw.githubusercontent.com/logicfracture01/logic-motion/main/docs/omnibus/frame-structure.png" alt="A frame from logic-motion's omnibus render" width="100%"></a>
+
 ### [logic-edit](https://github.com/logicfracture01/logic-edit) <sub>a video editor for the terminal</sub>
 
 No ffmpeg, no ffprobe, no external media binaries. The entire media path — JSON, PNG, BMP, PNM, WAV, APNG, AVI, GIF, JPEG — is implemented in the repository.
@@ -32,6 +34,8 @@ A 3D creation suite where a scene is a JSON file plus a script: quad and n-gon m
 - **No GUI, no binary project file** — geometry and materials are readable text.
 - **Proven** — 52 tests covering primitives, modifiers and rendering, with [CI green](https://github.com/logicfracture01/logic-metals/actions).
 - **No dependencies** — renders without a graphics driver.
+
+<p align="center"><a href="https://github.com/logicfracture01/logic-metals"><img src="https://raw.githubusercontent.com/logicfracture01/logic-metals/main/examples/showcase.png" alt="A render from logic-metals" width="560"></a></p>
 
 > **243 tests** across the three featured repositories · two green CI pipelines · MIT throughout
 
