@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Raghav Singh — Logic Fracture</title>
+<meta name="description" content="Local-first, agent-operable media tools: motion graphics, video editing, 3D, voice and the router that keeps them running offline.">
+<meta property="og:title" content="Raghav Singh — Logic Fracture">
+<meta property="og:description" content="Media tools that agents can operate.">
+<style>
+  :root{
+    --bg:#08080c; --bg2:#050506;
+    --ink:#f5f5f7; --muted:#a6a2b3; --dim:#6f6b7e;
+    --line:rgba(223,227,255,.1); --line2:rgba(223,227,255,.16);
+    --card:rgba(255,255,255,.025); --card-hover:rgba(255,255,255,.045);
+    --indigo:#818cf8; --teal:#2dd4bf; --green:#34d399;
+    --grid:rgba(223,227,255,.05);
+    --bloom1:rgba(99,102,241,.34); --bloom2:rgba(20,184,166,.22); --bloom3:rgba(129,140,248,.14);
+    --sheen:rgba(255,255,255,.05);
+    --scan:rgba(255,255,255,.03);
+    --spark:rgba(255,255,255,.6);
+    --shadow:0 30px 80px -40px rgba(0,0,0,.9);
+    --vig:radial-gradient(120% 90% at 50% 30%,transparent 55%,rgba(0,0,0,.45));
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme: light){
+    :root:not([data-theme]){
+      --bg:#fbfaf6; --bg2:#eeebe2;
+      --ink:#14120f; --muted:#5b554b; --dim:#7d766a;
+      --line:rgba(20,18,15,.12); --line2:rgba(20,18,15,.2);
+      --card:rgba(20,18,15,.025); --card-hover:rgba(20,18,15,.05);
+      --indigo:#4f46e5; --teal:#0d9488; --green:#0f9f7a;
+      --grid:rgba(20,18,15,.05);
+      --bloom1:rgba(99,102,241,.16); --bloom2:rgba(13,148,136,.13); --bloom3:rgba(129,140,248,.1);
+      --sheen:rgba(255,255,255,.4);
+      --scan:rgba(20,18,15,.022);
+      --spark:rgba(20,18,15,.35);
+      --shadow:0 30px 80px -50px rgba(60,50,30,.35);
+      --vig:radial-gradient(120% 90% at 50% 30%,transparent 60%,rgba(90,80,60,.12));
+    }
+  }
+  :root[data-theme="light"]{
+    --bg:#fbfaf6; --bg2:#eeebe2;
+    --ink:#14120f; --muted:#5b554b; --dim:#7d766a;
+    --line:rgba(20,18,15,.12); --line2:rgba(20,18,15,.2);
+    --card:rgba(20,18,15,.025); --card-hover:rgba(20,18,15,.05);
+    --indigo:#4f46e5; --teal:#0d9488; --green:#0f9f7a;
+    --grid:rgba(20,18,15,.05);
+    --bloom1:rgba(99,102,241,.16); --bloom2:rgba(13,148,136,.13); --bloom3:rgba(129,140,248,.1);
+    --sheen:rgba(255,255,255,.4);
+    --scan:rgba(20,18,15,.022);
+    --spark:rgba(20,18,15,.35);
+    --shadow:0 30px 80px -50px rgba(60,50,30,.35);
+    --vig:radial-gradient(120% 90% at 50% 30%,transparent 60%,rgba(90,80,60,.12));
+  }
+  :root[data-theme="mono"]{
+    --bg:#000; --bg2:#000;
+    --ink:#fff; --muted:#b9b9b9; --dim:#7c7c7c;
+    --line:rgba(255,255,255,.14); --line2:rgba(255,255,255,.26);
+    --card:rgba(255,255,255,.03); --card-hover:rgba(255,255,255,.06);
+    --indigo:#fff; --teal:#d2d2d2; --green:#fff;
+    --grid:rgba(255,255,255,.065);
+    --bloom1:rgba(255,255,255,.1); --bloom2:rgba(255,255,255,.06); --bloom3:rgba(255,255,255,.05);
+    --sheen:rgba(255,255,255,.07);
+    --scan:rgba(255,255,255,.03);
+    --spark:rgba(255,255,255,.7);
+    --shadow:none;
+    --vig:radial-gradient(120% 90% at 50% 30%,transparent 55%,rgba(0,0,0,.6));
+  }
+  :root[data-theme="mono"] ::selection{background:#fff;color:#000}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);
+       -webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit}
+  ::selection{background:var(--indigo);color:#fff}
+
+  /* ---------- the live wallpaper ---------- */
+  .wall{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
+        background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%)}
+  .bloom{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform}
+  .b1{width:60vw;height:60vw;left:45%;top:-28vw;background:radial-gradient(circle,var(--bloom1),transparent 68%);
+      animation:drift1 26s ease-in-out infinite alternate}
+  .b2{width:55vw;height:55vw;left:-22vw;top:50vh;background:radial-gradient(circle,var(--bloom2),transparent 68%);
+      animation:drift2 32s ease-in-out infinite alternate}
+  .b3{width:45vw;height:45vw;left:28%;top:30vh;background:radial-gradient(circle,var(--bloom3),transparent 70%);
+      animation:drift3 41s ease-in-out infinite alternate}
+  @keyframes drift1{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-9vw,4vh,0) scale(1.12)}}
+  @keyframes drift2{from{transform:translate3d(0,0,0)}to{transform:translate3d(8vw,-6vh,0)}}
+  @keyframes drift3{from{transform:translate3d(0,0,0)}to{transform:translate3d(-7vw,7vh,0)}}
+
+  .grid{position:absolute;inset:-64px;
+        background-image:linear-gradient(var(--grid) 1px,transparent 1px),
+                         linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+        background-size:64px 64px;animation:pan 30s linear infinite}
+  @keyframes pan{from{transform:translate3d(0,0,0)}to{transform:translate3d(64px,0,0)}}
+
+  .sheen{position:absolute;top:-40%;height:180%;width:34vw;transform:rotate(-13deg);
+         background:linear-gradient(90deg,transparent,var(--sheen),transparent);will-change:transform}
+  .s1{animation:sweep 26s cubic-bezier(.4,0,.2,1) infinite}
+  .s2{width:20vw;opacity:.55;animation:sweep 38s cubic-bezier(.4,0,.2,1) infinite;animation-delay:-17s}
+  @keyframes sweep{from{transform:translateX(-40vw) rotate(-13deg)}to{transform:translateX(125vw) rotate(-13deg)}}
+
+  .scan{position:absolute;left:0;right:0;height:220px;
+        background:linear-gradient(180deg,transparent,var(--scan),transparent);
+        animation:scan 17s linear infinite}
+  @keyframes scan{from{transform:translateY(-240px)}to{transform:translateY(100vh)}}
+
+  .spark{position:absolute;width:3px;height:3px;border-radius:50%;
+         background:radial-gradient(circle,var(--spark),transparent 70%);
+         animation:twinkle var(--t,8s) ease-in-out infinite;animation-delay:var(--d,0s);
+         left:var(--x);top:var(--y)}
+  @keyframes twinkle{0%,100%{opacity:0;transform:translateY(0)}50%{opacity:1;transform:translateY(var(--dy,-6px))}}
+
+  .vignette{position:absolute;inset:0;background:var(--vig)}
+
+  html.no-motion .wall *{animation:none!important}
+  @media (prefers-reduced-motion: reduce){.wall *{animation:none!important}}
+
+  /* ---------- layout ---------- */
+  .wrap{width:min(1080px,calc(100% - 48px));margin:0 auto}
+  header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;
+             padding:26px 0 10px;font:12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;letter-spacing:.18em;font-weight:600}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pulse 3.8s ease-in-out infinite;flex:none}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.8)}}
+  .top nav{display:flex;gap:18px;flex-wrap:wrap}
+  .top nav a{text-decoration:none;color:var(--muted)}
+  .top nav a:hover{color:var(--ink)}
+  .controls{display:flex;gap:8px;flex-wrap:wrap}
+  .top button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--muted);
+              background:none;border:1px solid var(--line);padding:5px 10px;cursor:pointer}
+  .top button:hover{color:var(--ink);border-color:var(--line2)}
+
+  .hero{padding:10vh 0 8vh;max-width:900px}
+  .eyebrow{font:12px/1.4 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
+  h1{font-size:clamp(52px,10vw,118px);line-height:.94;letter-spacing:-.035em;font-weight:800;margin:0 0 28px}
+  h1 .thin{color:var(--dim);font-weight:600}
+  .lede{font-size:clamp(17px,2vw,21px);line-height:1.55;color:var(--muted);max-width:640px;margin:0 0 18px}
+  .lede strong{color:var(--ink);font-weight:600}
+  .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px;font:11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+  .tags span{border:1px solid var(--line);padding:7px 10px;color:var(--muted)}
+  .rule{height:1px;background:linear-gradient(90deg,var(--indigo),transparent 70%);opacity:.6;margin:0 0 8vh}
+
+  section{padding:7vh 0;border-top:1px solid var(--line)}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin:0 0 34px}
+  .num{font:12px/1 var(--mono);letter-spacing:.12em;color:var(--dim)}
+  h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.02em;margin:0;font-weight:700}
+  .sec-head p{margin:0 0 0 auto;font:12px/1.4 var(--mono);color:var(--dim);letter-spacing:.06em}
+
+  .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .card{display:block;text-decoration:none;border:1px solid var(--line);background:var(--card);
+        padding:22px 22px 20px;transition:border-color .2s,background .2s,transform .2s}
+  .card:hover{border-color:var(--line2);background:var(--card-hover);transform:translateY(-2px)}
+  .card .name{display:flex;align-items:center;justify-content:space-between;gap:10px;
+              font:600 15px/1.3 var(--mono);letter-spacing:.02em;margin:0 0 4px}
+  .card .name span{color:var(--indigo);font-weight:400}
+  .card .kind{font:11px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:0 0 14px}
+  .card p{color:var(--muted);font-size:14.5px;margin:0;line-height:1.55}
+  .card .go{display:inline-block;margin-top:16px;font:11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--indigo)}
+
+  .cols{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
+  @media (max-width:760px){.cols{grid-template-columns:1fr}}
+  ul.rules{list-style:none;margin:0;padding:0}
+  ul.rules li{padding:14px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}
+  ul.rules li strong{color:var(--ink);font-weight:600}
+  .quote{margin:0;padding:22px 24px;border-left:2px solid var(--indigo);background:var(--card);
+         font-size:15px;color:var(--muted)}
+  .quote b{color:var(--ink)}
+  .lf p{color:var(--muted);max-width:70ch}
+  .lf .big{margin:0 0 8px;color:var(--ink);font-size:clamp(20px,2.6vw,26px);letter-spacing:-.02em;font-weight:650}
+  .lf .motto{margin-top:22px;font:13px/1.5 var(--mono);color:var(--dim)}
+
+  footer{padding:46px 0 60px;border-top:1px solid var(--line);display:flex;gap:18px;flex-wrap:wrap;
+         align-items:center;justify-content:space-between;font:12px/1.5 var(--mono);color:var(--dim);letter-spacing:.04em}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--ink)}
+
+  @media (max-width:560px){
+    .wrap{width:calc(100% - 32px)}
+    .hero{padding:7vh 0 6vh}
+    .top nav{display:none}
+    .sec-head p{display:none}
+    .card{padding:18px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wall" aria-hidden="true">
+  <div class="bloom b1"></div>
+  <div class="bloom b2"></div>
+  <div class="bloom b3"></div>
+  <div class="grid"></div>
+  <div class="sheen s1"></div>
+  <div class="sheen s2"></div>
+  <div class="scan"></div>
+  <span class="spark" style="--x:8%;--y:18%;--d:0s;--t:9s"></span>
+  <span class="spark" style="--x:23%;--y:63%;--d:-3s;--t:11s;--dy:5px"></span>
+  <span class="spark" style="--x:41%;--y:12%;--d:-6s;--t:8s"></span>
+  <span class="spark" style="--x:57%;--y:47%;--d:-1s;--t:12s;--dy:-7px"></span>
+  <span class="spark" style="--x:69%;--y:26%;--d:-8s;--t:10s"></span>
+  <span class="spark" style="--x:81%;--y:72%;--d:-4s;--t:13s;--dy:6px"></span>
+  <span class="spark" style="--x:92%;--y:34%;--d:-2s;--t:9s"></span>
+  <span class="spark" style="--x:34%;--y:86%;--d:-7s;--t:10s;--dy:-5px"></span>
+  <span class="spark" style="--x:73%;--y:58%;--d:-5s;--t:12s"></span>
+  <span class="spark" style="--x:14%;--y:41%;--d:-9s;--t:8s;--dy:4px"></span>
+  <div class="vignette"></div>
+</div>
+
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="#top"><span class="dot"></span> Logic Fracture</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#built">How</a>
+      <a href="#fracture">Logic Fracture</a>
+      <a href="https://github.com/logicfracture01">GitHub ↗</a>
+    </nav>
+    <div class="controls">
+      <button id="theme" type="button">Theme: auto</button>
+      <button id="motion" type="button" aria-pressed="true">Motion: on</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <div class="hero">
+      <p class="eyebrow">Raghav Singh · Est. 2024 · Local-first · MIT</p>
+      <h1>Logic<br><span class="thin">Fracture.</span></h1>
+      <p class="lede"><strong>Media tools that agents can operate.</strong> A project is a JSON document a model can read and rewrite; the render is deterministic, so it can be diffed, versioned and re-run.</p>
+      <p class="lede">Video, motion graphics, 3D and voice — plus the router that keeps them running offline.</p>
+      <div class="tags">
+        <span>Rust</span><span>TypeScript</span><span>Python</span><span>No binary project files</span>
+      </div>
+    </div>
+
+    <div class="rule"></div>
+
+    <section id="work">
+      <div class="sec-head">
+        <span class="num">01</span>
+        <h2>Selected work</h2>
+        <p>five tools, one contract</p>
+      </div>
+
+      <div class="projects">
+        <a class="card" href="https://github.com/logicfracture01/logic-motion">
+          <p class="name">logic-motion <span>v0.3.0</span></p>
+          <p class="kind">Motion graphics for LLMs</p>
+          <p>A CLI-first compositor. Compositions, layers, keyframes, expressions, masks, track mattes, 2.5D cameras, particles and text animators are plain JSON. 116 tests, CI green.</p>
+          <span class="go">Open repository →</span>
+        </a>
+
+        <a class="card" href="https://github.com/logicfracture01/logic-edit">
+          <p class="name">logic-edit <span></span></p>
+          <p class="kind">A video editor for the terminal</p>
+          <p>No ffmpeg, no ffprobe, no external media binaries. The entire media path is implemented in the repository: JSON, PNG, BMP, PNM, WAV, APNG, AVI, GIF, JPEG. Rust, std only, 94 tests.</p>
+          <span class="go">Open repository →</span>
+        </a>
+
+        <a class="card" href="https://github.com/logicfracture01/logic-metals">
+          <p class="name">logic-metals <span></span></p>
+          <p class="kind">3D for machines that think</p>
+          <p>A 3D creation suite where a scene is a JSON file plus a script: quad and n-gon meshes, a modifier stack, a software rasterizer and a CPU path tracer. 52 tests, CI green.</p>
+          <span class="go">Open repository →</span>
+        </a>
+
+        <a class="card" href="https://github.com/logicfracture01/logic-audio">
+          <p class="name">logic-audio <span></span></p>
+          <p class="kind">Studio-grade speech for agents</p>
+          <p>Local-first text-to-speech with its own neural inference runner. Kokoro-82M by default; performance markup, EBU R128 mastering, JSON timings and subtitles.</p>
+          <span class="go">Open repository →</span>
+        </a>
+
+        <a class="card" href="https://github.com/logicfracture01/logic-router">
+          <p class="name">logic-router <span></span></p>
+          <p class="kind">One endpoint for free LLM tiers</p>
+          <p>One OpenAI-compatible endpoint in front of free provider keys: failover, bounded concurrency, circuit breakers, a crash supervisor. Keys stay on the device.</p>
+          <span class="go">Open repository →</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="built">
+      <div class="sec-head">
+        <span class="num">02</span>
+        <h2>How they are built</h2>
+        <p>the same four rules everywhere</p>
+      </div>
+      <div class="cols">
+        <ul class="rules">
+          <li><strong>JSON is the project file.</strong> Anything a model writes, a person can audit.</li>
+          <li><strong>Deterministic output.</strong> Same input, same bytes — artifacts can be diffed, versioned and re-rendered.</li>
+          <li><strong>Zero dependencies where avoidable.</strong> std-only Rust, no npm, no external binaries.</li>
+          <li><strong>Local-first.</strong> Keys, media and models stay on the machine.</li>
+        </ul>
+        <div>
+          <blockquote class="quote"><b>262 tests</b> across logic-motion, logic-edit and logic-metals · two green CI pipelines · MIT throughout.</blockquote>
+          <p class="motto" style="font:12px/1.6 var(--mono);color:var(--dim);margin-top:18px">
+            Every claim here is checkable in the repositories.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fracture" class="lf">
+      <div class="sec-head">
+        <span class="num">03</span>
+        <h2>Logic Fracture</h2>
+        <p>the other half</p>
+      </div>
+      <p class="big">Consent-gated security assessment.</p>
+      <p>No mission runs until the target owner has cryptographically authorised that exact scope. Every action is recorded in a hash-chained ledger, secrets are scrubbed before a model sees tool output, and the result ships as a signed, offline-verifiable <code>.lfd</code> evidence container.</p>
+      <p class="motto">The platform that cannot prove consent is not a security tool.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2026 Raghav Singh · Logic Fracture</span>
+    <span><a href="https://github.com/logicfracture01">github.com/logicfracture01</a></span>
+  </footer>
+</div>
+
+<script>
+  const root = document.documentElement;
+  const btn = document.getElementById('motion');
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  if (store.get('motion') === 'off') { root.classList.add('no-motion'); }
+  const paint = () => {
+    const on = !root.classList.contains('no-motion');
+    btn.textContent = 'Motion: ' + (on ? 'on' : 'off');
+    btn.setAttribute('aria-pressed', String(on));
+  };
+  paint();
+  btn.addEventListener('click', () => {
+    root.classList.toggle('no-motion');
+    store.set('motion', root.classList.contains('no-motion') ? 'off' : 'on');
+    paint();
+  });
+
+  const themes = ['auto', 'dark', 'light', 'mono'];
+  const tbtn = document.getElementById('theme');
+  let ti = Math.max(0, themes.indexOf(store.get('theme') || 'auto'));
+  const paintTheme = () => {
+    const t = themes[ti];
+    if (t === 'auto') { root.removeAttribute('data-theme'); }
+    else { root.setAttribute('data-theme', t); }
+    tbtn.textContent = 'Theme: ' + t;
+  };
+  paintTheme();
+  tbtn.addEventListener('click', () => {
+    ti = (ti + 1) % themes.length;
+    store.set('theme', themes[ti]);
+    paintTheme();
+  });
+</script>
+</body>
+</html>
