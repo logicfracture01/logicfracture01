@@ -9,11 +9,10 @@ Local-first · MIT · no binary project files · Rust, TypeScript, Python
 
 <sub>[01 Selected work](#user-content-01--selected-work) · [02 How they are built](#user-content-02--how-they-are-built) · [03 Logic Fracture](#user-content-03--logic-fracture) · [↑ top](#)</sub>
 
-<p align="right">
+<p>
   <a href="https://github.com/logicfracture01/logic-motion/actions"><img src="https://img.shields.io/github/actions/workflow/status/logicfracture01/logic-motion/ci.yml?branch=main&style=flat-square&label=motion%20ci&labelColor=0b0b10" alt="logic-motion CI"></a>
   <a href="https://github.com/logicfracture01/logic-metals/actions"><img src="https://img.shields.io/github/actions/workflow/status/logicfracture01/logic-metals/ci.yml?branch=main&style=flat-square&label=metals%20ci&labelColor=0b0b10" alt="logic-metals CI"></a>
   <a href="https://github.com/logicfracture01/logic-motion/commits/main"><img src="https://img.shields.io/github/last-commit/logicfracture01/logic-motion?style=flat-square&label=last%20commit&labelColor=0b0b10" alt="last commit"></a>
-  <a href="https://github.com/logicfracture01/logic-motion/blob/main/LICENSE"><img src="https://img.shields.io/github/license/logicfracture01/logic-motion?style=flat-square&label=licence&labelColor=0b0b10" alt="MIT licence"></a>
 </p>
 
 ### Start here
