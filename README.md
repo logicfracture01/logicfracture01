@@ -23,7 +23,7 @@ A CLI-first compositor. Compositions, layers, keyframes, expressions, masks, tra
 
 No ffmpeg, no ffprobe, no external media binaries. The entire media path — JSON, PNG, BMP, PNM, WAV, APNG, AVI, GIF, JPEG — is implemented in the repository.
 
-- **Self-reliant** — Rust 2021, `std` only, 75 unit tests.
+- **Self-reliant** — Rust 2021, `std` only, 94 unit tests.
 - **Non-destructive** — an edit is a JSON program; source media is never rewritten.
 - **Resilient** — a job journal detects interrupted renders and resumes them.
 
@@ -37,16 +37,28 @@ A 3D creation suite where a scene is a JSON file plus a script: quad and n-gon m
 
 <p align="center"><a href="https://github.com/logicfracture01/logic-metals"><img src="https://raw.githubusercontent.com/logicfracture01/logic-metals/main/examples/showcase.png" alt="A render from logic-metals" width="560"></a></p>
 
-> **243 tests** across the three featured repositories · two green CI pipelines · MIT throughout
+### [logic-audio](https://github.com/logicfracture01/logic-audio) <sub>studio-grade speech for agents · local</sub>
+
+Local-first text-to-speech with its own neural inference runner: a small C harness talks to ONNX Runtime directly instead of shelling out to Piper. Kokoro-82M is the default voice; Piper, eSpeak and cloud engines sit behind one contract.
+
+- **Performed** — performance markup, an SSML subset, multi-speaker scripts, and per-line mastering: trim, de-ess, EQ, compression, EBU R128 loudness.
+- **Machine-readable** — JSON segment and word timings, SRT/VTT subtitles, deterministic caching; one line of text or stdin.
+- **Audible** — [8.4 s demo](https://github.com/logicfracture01/logic-audio/blob/master/demo/logic-audio-demo.mp3): Kokoro `am_michael`, mastered to −18.4 LUFS.
+
+### [logic-router](https://github.com/logicfracture01/logic-router) <sub>one endpoint for free LLM tiers</sub>
+
+A dependency-free local router: one OpenAI-compatible endpoint in front of free provider keys, a small dashboard, automatic failover. Node reference implementation, with a Rust port in the same repository.
+
+- **Bounded** — at most 64 upstream calls in flight and 4 per key, with a FIFO queue that answers `503` + `Retry-After` instead of exhausting memory.
+- **Self-healing** — circuit breakers with jittered backoff and a half-open probe, a supervisor that restarts crashes and hangs, atomic state writes.
+- **On-device** — binds to `127.0.0.1` only; keys never leave the machine.
+
+> **262 tests** across logic-motion, logic-edit and logic-metals · two green CI pipelines · MIT throughout
 
 <details>
 <summary><b>More work</b></summary>
 
 <br>
-
-**[logic-audio](https://github.com/logicfracture01/logic-audio)** — local-first text-to-speech for agents, with its own ONNX inference runner instead of shelling out to a TTS binary.
-
-**[logic-router](https://github.com/logicfracture01/logic-router)** — dependency-free local router for free LLM tiers: one OpenAI-compatible endpoint, failover, bounded concurrency, circuit breakers, crash supervisor. Keys stay on the device.
 
 **VRENLY** — tooling, asset storage and analytics for a video channel.
 
