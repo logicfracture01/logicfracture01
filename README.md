@@ -7,7 +7,7 @@
 
 Local-first · MIT · no binary project files · Rust, TypeScript, Python
 
-<sub>[01 Selected work](#user-content-01--selected-work) · [02 How they are built](#user-content-02--how-they-are-built) · [03 Logic Fracture](#user-content-03--logic-fracture) · [↑ top](#)</sub>
+<sub>[00 Now](#user-content-00--now) · [01 Selected work](#user-content-01--selected-work) · [02 How they are built](#user-content-02--how-they-are-built) · [03 Logic Fracture](#user-content-03--logic-fracture) · [↑ top](#)</sub>
 
 <p>
   <a href="https://github.com/logicfracture01/logic-motion/actions"><img src="https://img.shields.io/github/actions/workflow/status/logicfracture01/logic-motion/ci.yml?branch=main&style=flat-square&label=motion%20ci&labelColor=0b0b10" alt="logic-motion CI"></a>
@@ -24,6 +24,17 @@ Local-first · MIT · no binary project files · Rust, TypeScript, Python
 | Model, subdivide and path-trace in 3D | [**logic-metals**](https://github.com/logicfracture01/logic-metals) |
 | Turn text into mastered speech, with timings | [**logic-audio**](https://github.com/logicfracture01/logic-audio) |
 | Keep a pool of free LLM keys alive | [**logic-router**](https://github.com/logicfracture01/logic-router) |
+
+<!-- NOW:START -->
+## 00 — Now
+
+<sub>Auto-refreshed · 2026-12-05 07:25 UTC · [workflow](https://github.com/logicfracture01/logicfracture01/actions/workflows/now.yml)</sub>
+
+- **Latest push** — `logic-edit`, 2026-12-05 · 22 commits in the last 7 days
+- **Latest release** — `logic-motion v0.3.0` · `logic-edit v0.0.2`
+- **CI green** — `logic-motion`, `logic-metals`
+- **Suite** — 5 public repositories · 262 tests · MIT
+<!-- NOW:END -->
 
 ## 01 — Selected work
 
