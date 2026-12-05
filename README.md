@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header-light.svg?v=6">
-  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header-dark.svg?v=6" alt="Raghav Singh — Logic Fracture" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header-light.svg?v=7">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/header-dark.svg?v=7" alt="Raghav Singh — Logic Fracture" width="100%">
 </picture>
 
 **Media tools that agents can operate.** A project is a JSON document a model can read and rewrite; the render is deterministic, so it can be diffed, versioned and re-run. Video, motion graphics, 3D and voice — plus the router that keeps them running offline.
