@@ -26,7 +26,12 @@ Local-first · MIT · no binary project files · Rust, TypeScript, Python
 | Keep a pool of free LLM keys alive | [**logic-router**](https://github.com/logicfracture01/logic-router) |
 
 <!-- NOW:START -->
-## 00 — Now
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=1">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=1" alt="" width="100%">
+</picture>
+
+00 — Now
 
 <sub>Auto-refreshed · 2026-12-05 07:26 UTC · [workflow](https://github.com/logicfracture01/logicfracture01/actions/workflows/now.yml)</sub>
 
@@ -36,7 +41,12 @@ Local-first · MIT · no binary project files · Rust, TypeScript, Python
 - **Suite** — 5 public repositories · 262 tests · MIT
 <!-- NOW:END -->
 
-## 01 — Selected work
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=1">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=1" alt="" width="100%">
+</picture>
+
+01 — Selected work
 
 ### [logic-motion](https://github.com/logicfracture01/logic-motion) <sub>motion graphics for LLMs · v0.3.0</sub>
 
@@ -61,7 +71,7 @@ lm render -o film.mp4
 
 </details>
 
-<a href="https://github.com/logicfracture01/logic-motion"><img src="https://raw.githubusercontent.com/logicfracture01/logic-motion/main/docs/omnibus/frame-structure.png" alt="A frame from logic-motion's omnibus render" width="100%"></a>
+<a href="https://github.com/logicfracture01/logic-motion/blob/main/examples/demo/demo.mp4"><img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/demo.gif" alt="logic-motion demo, 8 seconds, animated" width="100%"></a>
 
 ### [logic-edit](https://github.com/logicfracture01/logic-edit) <sub>a video editor for the terminal</sub>
 
@@ -162,17 +172,32 @@ npm start                      # supervisor + dashboard on 127.0.0.1:20129
 
 </details>
 
-## 02 — How they are built
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=1">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=1" alt="" width="100%">
+</picture>
+
+02 — How they are built
 
 - **JSON is the project file.** Anything a model writes, a person can audit.
 - **Deterministic output.** Same input, same bytes — artifacts can be diffed, versioned and re-rendered.
 - **Zero dependencies where avoidable.** `std`-only Rust, no npm, no external binaries.
 - **Local-first.** Keys, media and models stay on the machine.
 
-## 03 — Logic Fracture
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=1">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=1" alt="" width="100%">
+</picture>
+
+03 — Logic Fracture
 
 **Logic Fracture** is the other half of the work: consent-gated security assessment. No mission runs until the target owner has cryptographically authorised that exact scope. Every action is recorded in a hash-chained ledger, secrets are scrubbed before a model sees tool output, and the result ships as a signed, offline-verifiable `.lfd` evidence container.
 
 > The platform that cannot prove consent is not a security tool.
 
 <sub>© 2026 Raghav Singh · Logic Fracture · Every claim above is MIT-licensed and checkable in the repositories. · [↑ top](#)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=1">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=1" alt="" width="100%">
+</picture>
