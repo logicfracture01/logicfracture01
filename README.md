@@ -28,7 +28,7 @@ Local-first · MIT · no binary project files · Rust, TypeScript, Python
 <!-- NOW:START -->
 ## 00 — Now
 
-<sub>Auto-refreshed · 2026-12-05 07:25 UTC · [workflow](https://github.com/logicfracture01/logicfracture01/actions/workflows/now.yml)</sub>
+<sub>Auto-refreshed · 2026-12-05 07:26 UTC · [workflow](https://github.com/logicfracture01/logicfracture01/actions/workflows/now.yml)</sub>
 
 - **Latest push** — `logic-edit`, 2026-12-05 · 22 commits in the last 7 days
 - **Latest release** — `logic-motion v0.3.0` · `logic-edit v0.0.2`
