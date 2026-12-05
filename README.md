@@ -58,7 +58,7 @@ A 3D creation suite where a scene is a JSON file plus a script: quad and n-gon m
 
 ## Logic Fracture
 
-[**Logic Fracture**](https://github.com/logicfracture01/logicfracture) is the other half of the work: consent-gated security assessment. No mission runs until the target owner has cryptographically authorised that exact scope. Every action is recorded in a hash-chained ledger, secrets are scrubbed before a model sees tool output, and the result ships as a signed, offline-verifiable `.lfd` evidence container.
+**Logic Fracture** is the other half of the work: consent-gated security assessment. No mission runs until the target owner has cryptographically authorised that exact scope. Every action is recorded in a hash-chained ledger, secrets are scrubbed before a model sees tool output, and the result ships as a signed, offline-verifiable `.lfd` evidence container.
 
 > The platform that cannot prove consent is not a security tool.
 
