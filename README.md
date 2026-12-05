@@ -5,7 +5,7 @@
 
 **Media tools that agents can operate.** A project is a JSON document a model can read and rewrite; the render is deterministic, so it can be diffed, versioned and re-run. Video, motion graphics, 3D and voice — plus the router that keeps them running offline.
 
-Local-first · MIT · no binary project files · Rust, TypeScript, Python
+Local-first · MIT · no binary project files · Rust, TypeScript, Python · [live page ↗](https://logicfracture01.github.io/logicfracture01/)
 
 <sub>[00 Now](#user-content-00--now) · [01 Selected work](#user-content-01--selected-work) · [02 How they are built](#user-content-02--how-they-are-built) · [03 Logic Fracture](#user-content-03--logic-fracture) · [↑ top](#)</sub>
 
