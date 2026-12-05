@@ -7,6 +7,8 @@
 
 Local-first · MIT · no binary project files · Rust, TypeScript, Python · [live page ↗](https://logicfracture01.github.io/logicfracture01/)
 
+**[Open the live profile page ↘](https://logicfracture01.github.io/logicfracture01/)**
+
 <sub>[00 Now](#user-content-00--now) · [01 Selected work](#user-content-01--selected-work) · [02 How they are built](#user-content-02--how-they-are-built) · [03 Logic Fracture](#user-content-03--logic-fracture) · [↑ top](#)</sub>
 
 <p>
