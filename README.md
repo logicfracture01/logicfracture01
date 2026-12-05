@@ -27,8 +27,8 @@ Local-first · MIT · no binary project files · Rust, TypeScript, Python · [li
 
 <!-- NOW:START -->
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=1">
-  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=1" alt="" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=2">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=2" alt="" width="100%">
 </picture>
 
 00 — Now
@@ -42,8 +42,8 @@ Local-first · MIT · no binary project files · Rust, TypeScript, Python · [li
 <!-- NOW:END -->
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=1">
-  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=1" alt="" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=2">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=2" alt="" width="100%">
 </picture>
 
 01 — Selected work
@@ -173,8 +173,8 @@ npm start                      # supervisor + dashboard on 127.0.0.1:20129
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=1">
-  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=1" alt="" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=2">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=2" alt="" width="100%">
 </picture>
 
 02 — How they are built
@@ -185,8 +185,8 @@ npm start                      # supervisor + dashboard on 127.0.0.1:20129
 - **Local-first.** Keys, media and models stay on the machine.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=1">
-  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=1" alt="" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=2">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=2" alt="" width="100%">
 </picture>
 
 03 — Logic Fracture
@@ -198,6 +198,6 @@ npm start                      # supervisor + dashboard on 127.0.0.1:20129
 <sub>© 2026 Raghav Singh · Logic Fracture · Every claim above is MIT-licensed and checkable in the repositories. · [↑ top](#)</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=1">
-  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=1" alt="" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=2">
+  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=2" alt="" width="100%">
 </picture>

@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="130" viewBox="0 0 1280 130" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150" aria-hidden="true">
   <defs>
     <radialGradient id="bA">
-      <stop offset="0" stop-color="#6366f1" stop-opacity="0.16"/>
-      <stop offset="0.55" stop-color="#6366f1" stop-opacity="0.04"/>
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.26"/>
+      <stop offset="0.55" stop-color="#6366f1" stop-opacity="0.07"/>
       <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="bB">
-      <stop offset="0" stop-color="#0d9488" stop-opacity="0.12"/>
-      <stop offset="0.6" stop-color="#0d9488" stop-opacity="0.03"/>
+      <stop offset="0" stop-color="#0d9488" stop-opacity="0.20"/>
+      <stop offset="0.6" stop-color="#0d9488" stop-opacity="0.05"/>
       <stop offset="1" stop-color="#0d9488" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="spk">
-      <stop offset="0" stop-color="#14120f" stop-opacity="0.3"/>
+      <stop offset="0" stop-color="#14120f" stop-opacity="0.45"/>
       <stop offset="1" stop-color="#14120f" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.3"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.45"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
@@ -27,7 +27,7 @@
       <stop offset="1" stop-color="#0d9488" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
-      <path d="M64 0H0V64" fill="none" stroke="#14120f" stroke-opacity="0.05" stroke-width="1"/>
+      <path d="M64 0H0V64" fill="none" stroke="#14120f" stroke-opacity="0.07" stroke-width="1"/>
     </pattern>
     <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#fff" stop-opacity="0"/>
@@ -35,14 +35,14 @@
       <stop offset="0.78" stop-color="#fff" stop-opacity="1"/>
       <stop offset="1" stop-color="#fff" stop-opacity="0"/>
     </linearGradient>
-    <mask id="fadeMask"><rect width="1280" height="130" fill="url(#fade)"/></mask>
+    <mask id="fadeMask"><rect width="1280" height="150" fill="url(#fade)"/></mask>
     <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="46"/>
     </filter>
   </defs>
 
   <g mask="url(#fadeMask)">
-    <rect x="-64" y="0" width="1408" height="130" fill="url(#grid)">
+    <rect x="-64" y="0" width="1408" height="150" fill="url(#grid)">
       <animateTransform attributeName="transform" type="translate" from="0 0" to="64 0" dur="30s" repeatCount="indefinite"/>
     </rect>
 
@@ -64,28 +64,38 @@
     </g>
 
     <g>
-      <circle cx="792" cy="90" r="0.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.39;0" dur="11.8s" begin="6.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="23.6s" begin="6.2s" repeatCount="indefinite"/></circle>
-      <circle cx="1137" cy="26" r="1.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.34;0" dur="12.0s" begin="3.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="24.0s" begin="3.0s" repeatCount="indefinite"/></circle>
-      <circle cx="36" cy="36" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.44;0" dur="6.9s" begin="6.9s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="13.8s" begin="6.9s" repeatCount="indefinite"/></circle>
-      <circle cx="192" cy="77" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.3;0" dur="6.5s" begin="7.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="13.0s" begin="7.8s" repeatCount="indefinite"/></circle>
-      <circle cx="1211" cy="31" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.49;0" dur="7.7s" begin="7.7s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="15.4s" begin="7.7s" repeatCount="indefinite"/></circle>
-      <circle cx="245" cy="113" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.4;0" dur="12.7s" begin="7.1s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="25.4s" begin="7.1s" repeatCount="indefinite"/></circle>
-      <circle cx="534" cy="109" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.51;0" dur="6.0s" begin="2.4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="12.0s" begin="2.4s" repeatCount="indefinite"/></circle>
-      <circle cx="759" cy="86" r="0.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.47;0" dur="7.8s" begin="6.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="15.6s" begin="6.5s" repeatCount="indefinite"/></circle>
-      <circle cx="249" cy="62" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.31;0" dur="5.9s" begin="7.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="11.8s" begin="7.8s" repeatCount="indefinite"/></circle>
+      <circle cx="792" cy="104" r="0.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.39;0" dur="11.8s" begin="6.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="23.6s" begin="6.2s" repeatCount="indefinite"/></circle>
+      <circle cx="1137" cy="28" r="1.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.34;0" dur="12.0s" begin="3.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="24.0s" begin="3.0s" repeatCount="indefinite"/></circle>
+      <circle cx="36" cy="40" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.44;0" dur="6.9s" begin="6.9s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="13.8s" begin="6.9s" repeatCount="indefinite"/></circle>
+      <circle cx="192" cy="89" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.3;0" dur="6.5s" begin="7.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="13.0s" begin="7.8s" repeatCount="indefinite"/></circle>
+      <circle cx="1211" cy="34" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.49;0" dur="7.7s" begin="7.7s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="15.4s" begin="7.7s" repeatCount="indefinite"/></circle>
+      <circle cx="245" cy="132" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.4;0" dur="12.7s" begin="7.1s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="25.4s" begin="7.1s" repeatCount="indefinite"/></circle>
+      <circle cx="534" cy="128" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.51;0" dur="6.0s" begin="2.4s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="12.0s" begin="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="759" cy="100" r="0.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.47;0" dur="7.8s" begin="6.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="15.6s" begin="6.5s" repeatCount="indefinite"/></circle>
+      <circle cx="249" cy="72" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.31;0" dur="5.9s" begin="7.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="11.8s" begin="7.8s" repeatCount="indefinite"/></circle>
       <circle cx="1068" cy="16" r="1.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.3;0" dur="8.2s" begin="4.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="16.4s" begin="4.6s" repeatCount="indefinite"/></circle>
-      <circle cx="898" cy="78" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.59;0" dur="6.4s" begin="2.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 5;0 0" dur="12.8s" begin="2.0s" repeatCount="indefinite"/></circle>
-      <circle cx="447" cy="50" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.56;0" dur="11.3s" begin="0.9s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="22.6s" begin="0.9s" repeatCount="indefinite"/></circle>
+      <circle cx="898" cy="90" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.59;0" dur="6.4s" begin="2.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 5;0 0" dur="12.8s" begin="2.0s" repeatCount="indefinite"/></circle>
+      <circle cx="447" cy="57" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.56;0" dur="11.3s" begin="0.9s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="22.6s" begin="0.9s" repeatCount="indefinite"/></circle>
       <circle cx="1086" cy="18" r="0.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.43;0" dur="7.1s" begin="4.1s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="14.2s" begin="4.1s" repeatCount="indefinite"/></circle>
-      <circle cx="442" cy="108" r="0.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.36;0" dur="7.8s" begin="2.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="15.6s" begin="2.5s" repeatCount="indefinite"/></circle>
-      <circle cx="797" cy="88" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.32;0" dur="13.0s" begin="1.3s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 5;0 0" dur="26.0s" begin="1.3s" repeatCount="indefinite"/></circle>
-      <circle cx="59" cy="90" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.45;0" dur="11.7s" begin="3.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="23.4s" begin="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="442" cy="127" r="0.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.36;0" dur="7.8s" begin="2.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="15.6s" begin="2.5s" repeatCount="indefinite"/></circle>
+      <circle cx="797" cy="102" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.32;0" dur="13.0s" begin="1.3s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 5;0 0" dur="26.0s" begin="1.3s" repeatCount="indefinite"/></circle>
+      <circle cx="59" cy="104" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.45;0" dur="11.7s" begin="3.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="23.4s" begin="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="1234" cy="92" r="1.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.64;0" dur="8.0s" begin="1.7s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="16.0s" begin="1.7s" repeatCount="indefinite"/></circle>
+      <circle cx="802" cy="110" r="0.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.32;0" dur="6.8s" begin="3.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 5;0 0" dur="13.6s" begin="3.0s" repeatCount="indefinite"/></circle>
+      <circle cx="386" cy="69" r="1.1" fill="url(#spk)"><animate attributeName="opacity" values="0;0.47;0" dur="12.8s" begin="3.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="25.6s" begin="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="614" cy="50" r="1.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.59;0" dur="12.3s" begin="0.9s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="24.6s" begin="0.9s" repeatCount="indefinite"/></circle>
+      <circle cx="797" cy="75" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.48;0" dur="6.9s" begin="3.9s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="13.8s" begin="3.9s" repeatCount="indefinite"/></circle>
+      <circle cx="98" cy="111" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.57;0" dur="10.7s" begin="5.3s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="21.4s" begin="5.3s" repeatCount="indefinite"/></circle>
+      <circle cx="714" cy="96" r="1.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.55;0" dur="7.5s" begin="7.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="15.0s" begin="7.8s" repeatCount="indefinite"/></circle>
+      <circle cx="826" cy="85" r="0.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.41;0" dur="9.1s" begin="6.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="18.2s" begin="6.2s" repeatCount="indefinite"/></circle>
+      <circle cx="594" cy="114" r="1.4" fill="url(#spk)"><animate attributeName="opacity" values="0;0.56;0" dur="8.1s" begin="5.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 5;0 0" dur="16.2s" begin="5.2s" repeatCount="indefinite"/></circle>
+      <circle cx="454" cy="117" r="1.8" fill="url(#spk)"><animate attributeName="opacity" values="0;0.48;0" dur="12.8s" begin="7.7s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="25.6s" begin="7.7s" repeatCount="indefinite"/></circle>
     </g>
 
-    <line x1="72" y1="65" x2="1208" y2="65" stroke="url(#rule)" stroke-width="1">
+    <line x1="72" y1="65" x2="1208" y2="65" stroke="url(#rule)" stroke-width="1.5">
       <animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="11s" repeatCount="indefinite"/>
     </line>
-    <circle cx="72" cy="65" r="2.5" fill="#0f9f7a">
+    <circle cx="72" cy="65" r="3" fill="#0f9f7a">
       <animate attributeName="opacity" values="1;0.2;1" dur="4.2s" repeatCount="indefinite"/>
     </circle>
   </g>
