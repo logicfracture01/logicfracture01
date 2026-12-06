@@ -28,16 +28,11 @@ Local-first · MIT · no binary project files · Rust, TypeScript, Python · [li
 | Keep a pool of free LLM keys alive | [**logic-router**](https://github.com/logicfracture01/logic-router) |
 
 <!-- NOW:START -->
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-light.svg?v=2">
-  <img src="https://raw.githubusercontent.com/logicfracture01/logicfracture01/master/assets/wall-dark.svg?v=2" alt="" width="100%">
-</picture>
+## 00 — Now
 
-00 — Now
+<sub>Auto-refreshed · 2026-12-06 14:22 UTC · [workflow](https://github.com/logicfracture01/logicfracture01/actions/workflows/now.yml)</sub>
 
-<sub>Auto-refreshed · 2026-12-05 07:26 UTC · [workflow](https://github.com/logicfracture01/logicfracture01/actions/workflows/now.yml)</sub>
-
-- **Latest push** — `logic-edit`, 2026-12-05 · 22 commits in the last 7 days
+- **Latest push** — `logic-router`, 2026-12-05 · 27 commits in the last 7 days
 - **Latest release** — `logic-motion v0.3.0` · `logic-edit v0.0.2`
 - **CI green** — `logic-motion`, `logic-metals`
 - **Suite** — 5 public repositories · 262 tests · MIT
