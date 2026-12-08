@@ -30,7 +30,7 @@ Local-first · MIT · no binary project files · Rust, TypeScript, Python · [li
 <!-- NOW:START -->
 ## 00 — Now
 
-<sub>Auto-refreshed · 2026-12-07 16:56 UTC · [workflow](https://github.com/logicfracture01/logicfracture01/actions/workflows/now.yml)</sub>
+<sub>Auto-refreshed · 2026-12-08 16:38 UTC · [workflow](https://github.com/logicfracture01/logicfracture01/actions/workflows/now.yml)</sub>
 
 - **Latest push** — `logic-router`, 2026-12-05 · 17 commits in the last 7 days
 - **Latest release** — `logic-motion v0.3.0` · `logic-edit v0.0.2`
